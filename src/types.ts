@@ -1,0 +1,16 @@
+export type {
+  ContactField,
+  ContactSubmission,
+  EducationItem,
+  ExperienceItem,
+  GalleryItem,
+  PortfolioData,
+  Profile,
+  ProjectItem,
+  SkillItem,
+  SocialLinks,
+  StatItem,
+  StorageMode,
+  UploadedFileMeta,
+  VersionInfo,
+} from '../lib/portfolioTypes';

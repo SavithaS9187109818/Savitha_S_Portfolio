@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!api/|assets/|Resume_Savitha_S\\.pdf).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
